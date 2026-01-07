@@ -10,16 +10,13 @@ load_dotenv()
 gemini=os.getenv("GEMINI_API_KEY")
 if(os.getenv("GEMINI_API_KEY") is not None):
     os.environ["GEMINI_API_KEY"] = gemini
-# os.environ["GEMINI_API_KEY"] = os.getenv("GEMINI_API_KEY")
 lchain=os.getenv("LANGCHAIN_API_KEY")
 if(os.getenv("LANGCHAIN_API_KEY") is not None):
     os.environ["LANGCHAIN_API_KEY"] = lchain
 ## Langsmith tracking
-#os.environ["LANGCHAIN_TRACING_V2"] = "true"
 trace=os.getenv("LANGCHAIN_TRACING_V2")
 if(os.getenv("LANGCHAIN_TRACING_V2") is not None):
     os.environ["LANGCHAIN_TRACING_V2"] = trace
-#os.environ["LANGCHAIN_API_KEY"] = os.getenv("LANGCHAIN_API_KEY")
 
 ##promot template
 
